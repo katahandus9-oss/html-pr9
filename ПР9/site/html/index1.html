@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>ПР №9 — Завдання 1</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <style type="text/css">
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: lavender;
+    }
+    .grid-site {
+      max-width: 1100px;
+      margin: 20px auto;
+      display: grid;
+      grid-template-columns: 240px 1fr 1fr;
+      grid-template-rows: 80px 180px 180px 70px;
+      gap: 10px;
+    }
+    .header {
+      grid-column: 1 / 4;
+      grid-row: 1;
+      background-color: orange;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+    .sidebar {
+      grid-column: 1;
+      grid-row: 2 / 4;
+      background-color: orangered;
+      color: #ffffff;
+      height: 370px;
+      padding: 15px;
+      box-sizing: border-box;
+    }
+    .content1 {
+      grid-column: 2 / 4;
+      grid-row: 2;
+      background-color: firebrick;
+      color: #ffffff;
+      height: 180px;
+      padding: 15px;
+      box-sizing: border-box;
+    }
+    .content2 {
+      grid-column: 2;
+      grid-row: 3;
+      background-color: mediumorchid;
+      color: #ffffff;
+      height: 180px;
+      padding: 15px;
+      box-sizing: border-box;
+    }
+    .content3 {
+      grid-column: 3;
+      grid-row: 3;
+      background-color: darkviolet;
+      color: #ffffff;
+      height: 180px;
+      padding: 15px;
+      box-sizing: border-box;
+    }
+    .footer {
+      grid-column: 1 / 4;
+      grid-row: 4;
+      background-color: goldenrod;
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .pulse {
+      display: inline-block;
+      transition: transform 0.3s ease;
+    }
+    .pulse:hover {
+      transform: scale(1.08);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="grid-site">
+    <header class="header">HEADER</header>
+    <aside class="sidebar">
+      <p><b>SIDEBAR</b></p>
+      <p><a href="../index.html" style="color: #ffffff;">На головну</a></p>
+    </aside>
+    <section class="content1">
+      <h2>CONTENT 1</h2>
+      <p class="pulse">Текст та графіка у сітковому блоці з фіксованою висотою.</p>
+    </section>
+    <section class="content2">
+      <h3>CONTENT 2</h3>
+      <p>Блок сітки №2.</p>
+    </section>
+    <section class="content3">
+      <h3>CONTENT 3</h3>
+      <p>Блок сітки №3.</p>
+    </section>
+    <footer class="footer">
+      FOOTER | Автор: Khandus K | <time>01-12-2026</time>
+    </footer>
+  </div>
+
+</body>
+</html>

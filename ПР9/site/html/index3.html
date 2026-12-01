@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ПР №9 — Завдання 3 (Адаптив)</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <style type="text/css">
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: slateblue;
+    }
+    .app {
+      max-width: 1000px;
+      margin: 20px auto;
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      grid-template-rows: 60px 1fr 60px;
+      gap: 10px;
+      padding: 10px;
+      background-color: #262936;
+      border-radius: 10px;
+    }
+    .navbar {
+      grid-column: 1 / 3;
+      background-color: dodgerblue;
+      color: #ffffff;
+      padding: 15px;
+      font-weight: bold;
+    }
+    .sidebar {
+      background-color: cyan;
+      color: #171717;
+      padding: 15px;
+      min-height: 240px;
+    }
+    .main-content {
+      background-color: #ffffff;
+      color: #171717;
+      padding: 15px;
+      min-height: 240px;
+    }
+    .footer {
+      grid-column: 1 / 3;
+      background-color: darkgray;
+      color: #ffffff;
+      padding: 15px;
+      text-align: center;
+    }
+    @media screen and (max-width: 680px) {
+      .app {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto auto;
+      }
+      .navbar, .sidebar, .main-content, .footer {
+        grid-column: 1;
+      }
+      .sidebar {
+        min-height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="app">
+    <nav class="navbar">navbar</nav>
+    <aside class="sidebar">sidebar</aside>
+    <main class="main-content">
+      <h2>main content</h2>
+      <p>Змініть ширину вікна браузера менше 680px, щоб побачити адаптацію сітки.</p>
+      <p><a href="../index.html">На головну</a></p>
+    </main>
+    <footer class="footer">footer | Khandus K | <time>01-12-2026</time></footer>
+  </div>
+
+</body>
+</html>
